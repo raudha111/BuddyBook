@@ -43,19 +43,32 @@ Each contact can contain:
 
 ## Screenshots
 
-<!-- Add actual application screenshots to the screenshots/ directory. -->
-
-| Contact List | Contact Details |
-|---|---|
-| ![Contact List](screenshots/contact-list.jpeg) | ![Contact Details](screenshots/contact-details.jpeg) |
-
-| Contact Management | Group Management |
-|---|---|
-| ![Contact Management](screenshots/contact-management.jpeg) | ![Group Management](screenshots/group-management.jpeg) |
-
-| Categories | Search |
-|---|---|
-| ![Categories](screenshots/categories.jpeg) | ![Search](screenshots/search.jpeg) |
+<table>
+  <tr>
+    <td align="center"><b>Contact List</b></td>
+    <td align="center"><b>Contact Details</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/contact-list.jpeg" width="250" height="450"></td>
+    <td align="center"><img src="screenshots/contact-details.jpeg" width="250" height="450"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Contact Management</b></td>
+    <td align="center"><b>Group Management</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/contact-management.jpeg" width="250" height="450"></td>
+    <td align="center"><img src="screenshots/group-management.jpeg" width="250" height="450"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Categories</b></td>
+    <td align="center"><b>Search</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/categories.jpeg" width="250" height="450"></td>
+    <td align="center"><img src="screenshots/search.jpeg" width="250" height="450"></td>
+  </tr>
+</table>
 
 ## Technology Stack
 
