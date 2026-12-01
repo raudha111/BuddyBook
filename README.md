@@ -123,7 +123,7 @@ Each contact can contain:
 
 A signed APK release will be made available through GitHub Releases.
 
-**[Download BuddyBook APK](REPLACE_WITH_GITHUB_RELEASE_URL)**
+**[Download BuddyBook APK](https://github.com/raudha111/BuddyBook/releases/tag/v.1.0.0)**
 
 ## Repository
 
