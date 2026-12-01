@@ -129,7 +129,9 @@ A signed APK release will be made available through GitHub Releases.
 
 GitHub: https://github.com/raudha111/BuddyBook
 
-## License
+## Author
 
-No license has been specified yet.
+Developed during study years in Universiti Teknologi MARA (UiTM), Shah Alam.
 
+**GitHub:** [raudha111](https://github.com/raudha111)\
+**Name:** Raudha Tokumei
